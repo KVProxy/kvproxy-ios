@@ -14,8 +14,6 @@ If you’ve ever thought:
 
 KVProxy is for you!
 
-**Requirements:** iOS 16.0+
-
 ---
 
 ## Why KVProxy?
@@ -61,6 +59,8 @@ Add KVProxy to your project via Xcode:
 2. Enter the repository URL: `https://github.com/kvproxy/kvproxy-ios`
 3. Choose the version you want.
 4. Add the **KVProxy** library to your app target.
+
+**Requirements:** iOS 16.0+
 
 ---
 
