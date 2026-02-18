@@ -6,7 +6,7 @@
 
 KVProxy is a lightweight Swift library that routes your app’s network requests through the [KVProxy](https://kvproxy.com) platform. _You never have to embed third-party API keys in your mobile app again._
 
-If your app talks directly to services like OpenAI, Anthropic, Stripe, SendGrid, or any API that requires a secret key, [KVProxy](https://kvproxy.com) lets you keep those secrets off the device without standing up and maintaining your own proxy server.
+If your app talks directly to services like OpenAI, Anthropic, Stripe, SendGrid, or any API that requires a secret key, KVProxy lets you keep those secrets off the device without standing up and maintaining your own proxy server.
 
 If you’ve ever thought:
 
