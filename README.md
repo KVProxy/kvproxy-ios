@@ -14,6 +14,8 @@ If you’ve ever thought:
 
 KVProxy is for you!
 
+Check out our **[iOS Demo project](https://github.com/KVProxy/kvproxy-ios-demo)** to see how to integrate KVProxy with a **single line of code.**
+
 ---
 
 ## Why KVProxy?
@@ -131,9 +133,11 @@ Clients are validated with DeviceCheck, and requests are forwarded securely thro
 
 ## Learn More
 
-Visit **[https://dash.kvproxy.com](https://dash.kvproxy.com)** to create your first project and start protecting your API keys today.
+Check out our **[iOS Demo project](https://github.com/KVProxy/kvproxy-ios-demo)** to see how to integrate KVProxy with a **single line of code.**
+
+Visit **[dash.kvproxy.com](https://dash.kvproxy.com)** to create your first project and start protecting your API keys today.
 
 Ship confidently.
 Keep secrets secret.
 
-Learn more at **[https://kvproxy.com](https://kvproxy.com)**
+Learn more at **[kvproxy.com](https://kvproxy.com)**
