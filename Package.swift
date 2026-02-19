@@ -17,7 +17,7 @@ let package = Package(
     .binaryTarget(
       name: "KVProxy",
       url: "https://github.com/kvproxy/kvproxy-ios/releases/download/1.0.0/KVProxy.xcframework.zip",
-      checksum: "97e8c4428e70b7bdcf3863b9cc598d4740d0b222290ab8173407497f3c5935b7"
+      checksum: "400a584c67abb133b46066ac09297407dcdbb298b9097dd5e45f06729d0cf99c"
     )
   ]
 )
